@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فانوس رمضان الخشب — إنفينيتي ستور</title>
+<meta name="description" content="فانوس رمضان من الخشب المقطوع بالليزر: هلال مجسّم، فانوس معلّق، وبرواز صورة. 480 جنيه بدل 500، والشحن مجاني.">
+<meta property="og:type" content="product">
+<meta property="og:title" content="فانوس رمضان الخشب — إنفينيتي ستور">
+<meta property="og:description" content="هلال مجسّم مفرّغ بالليزر وفانوس معلّق وبرواز صورة. 480 جنيه بدل 500، والشحن مجاني.">
+<meta name="theme-color" content="#fbf4e9">
+<meta property="og:url" content="https://bennu-agency.github.io/infinity-store-lantern/">
+<meta property="og:image" content="https://bennu-agency.github.io/infinity-store-lantern/hero.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="1148">
+<meta property="og:locale" content="ar_EG">
+<link rel="icon" href="logo.jpg">
+<link rel="preload" as="image" href="hero.jpg">
+<style>
+  :root{
+    --cream:#fbf4e9;
+    --card:#fffdf9;
+    --ink:#141210;
+    --ink-soft:#6b6259;
+    --wood:#1b1712;
+    --gold:#c9a24d;
+    --gold-soft:#f4e8cd;
+    --wa:#1f9d55;
+    --radius:18px;
+    --max:1040px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(120% 60% at 50% 0%, #fff7ea 0%, rgba(255,247,234,0) 60%),
+      var(--cream);
+    color:var(--ink);
+    font-family:"Segoe UI", Tahoma, "Noto Kufi Arabic", "Noto Naskh Arabic", system-ui, -apple-system, sans-serif;
+    line-height:1.65;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 16px}
+  a{color:inherit}
+
+  /* ---------- top bar ---------- */
+  .top{display:flex; align-items:center; gap:10px; padding:12px 0}
+  .top img{width:46px;height:46px;border-radius:50%;display:block;box-shadow:0 2px 8px rgba(42,21,16,.18)}
+  .brand{display:flex;flex-direction:column;line-height:1.2}
+  .brand b{font-size:15px;letter-spacing:.5px}
+  .brand span{font-size:12px;color:var(--ink-soft)}
+  .ship{margin-inline-start:auto;background:var(--gold-soft);color:#6b4a12;font-size:12.5px;font-weight:700;
+        padding:7px 12px;border-radius:999px;white-space:nowrap;border:1px solid #e6d3a8}
+
+  /* ---------- layout ---------- */
+  .hero{display:grid;gap:18px;padding:6px 0 8px}
+  @media(min-width:820px){
+    .hero{grid-template-columns:1fr 1fr;align-items:start;gap:34px;padding:18px 0 26px}
+    .hero-media{position:sticky;top:18px}
+  }
+  .shot{
+    position:relative;border-radius:var(--radius);overflow:hidden;background:#efe4d4;
+    box-shadow:0 14px 34px rgba(42,21,16,.16);
+  }
+  .shot img{display:block;width:100%;height:auto}
+  .badge{
+    position:absolute;inset-inline-start:12px;top:12px;background:var(--gold);color:#1b1712;font-weight:800;
+    font-size:13px;padding:6px 11px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.18)
+  }
+
+  h1{font-size:26px;line-height:1.35;margin:14px 0 8px;font-weight:800}
+  @media(min-width:820px){h1{font-size:34px;margin-top:0}}
+  .lead{margin:0 0 14px;color:var(--ink-soft);font-size:15.5px}
+
+  ul.pts{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:8px}
+  ul.pts li{position:relative;padding-inline-start:24px;font-size:15px}
+  ul.pts li::before{content:"";position:absolute;inset-inline-start:4px;top:9px;width:9px;height:9px;
+    border-radius:50%;background:var(--gold)}
+
+  .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 4px}
+  .price .now{font-size:34px;font-weight:900;color:var(--wood);letter-spacing:-.5px}
+  .price .now small{font-size:16px;font-weight:700}
+  .price .was{font-size:17px;color:#9a8577;text-decoration:line-through}
+  .price .save{font-size:13px;font-weight:800;color:#8a6a12;background:var(--gold-soft);
+    border-radius:8px;padding:3px 8px}
+  .sub{font-size:13.5px;color:var(--ink-soft);margin:0 0 16px}
+
+  /* ---------- order card ---------- */
+  .card{
+    background:var(--card);border:1px solid #efe0c8;border-radius:var(--radius);
+    padding:18px;box-shadow:0 10px 28px rgba(42,21,16,.07)
+  }
+  .card h2{margin:0 0 4px;font-size:19px}
+  .card .hint{margin:0 0 14px;font-size:13px;color:var(--ink-soft)}
+
+  .qty{display:flex;gap:8px;margin:0 0 14px}
+  .qty button{
+    flex:1;appearance:none;border:1.5px solid #e4d3b8;background:#fff;border-radius:12px;
+    padding:11px 0;font-size:16px;font-weight:800;color:var(--ink);cursor:pointer;font-family:inherit;
+    transition:.15s border-color,.15s background,.15s color
+  }
+  .qty button[aria-pressed="true"]{background:var(--wood);border-color:var(--wood);color:#fff}
+  .qty button:focus-visible{outline:3px solid #d9b96a;outline-offset:2px}
+
+  .field{margin:0 0 12px}
+  .field label{display:block;font-size:13.5px;font-weight:700;margin:0 0 5px}
+  .field label .opt{font-weight:400;color:var(--ink-soft);font-size:12.5px}
+  .field input,.field textarea{
+    width:100%;padding:12px 13px;border:1.5px solid #e4d3b8;border-radius:12px;background:#fff;
+    font-family:inherit;font-size:16px;color:var(--ink)
+  }
+  .field textarea{min-height:64px;resize:vertical}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(193,154,75,.18)}
+  .field .err{display:none;color:#a8281d;font-size:12.5px;margin-top:4px;font-weight:600}
+  .field.bad input,.field.bad textarea{border-color:#d05a4e}
+  .field.bad .err{display:block}
+
+  .total{display:flex;justify-content:space-between;align-items:center;
+    border-top:1px dashed #e4d3b8;margin:14px 0 12px;padding-top:12px}
+  .total span{font-size:14px;color:var(--ink-soft)}
+  .total b{font-size:22px;font-weight:900;color:var(--wood)}
+
+  .cta{
+    display:flex;align-items:center;justify-content:center;gap:9px;width:100%;
+    background:var(--wa);color:#fff;border:0;border-radius:14px;padding:15px 16px;
+    font-size:17px;font-weight:800;font-family:inherit;cursor:pointer;
+    box-shadow:0 8px 20px rgba(31,157,85,.28)
+  }
+  .cta:active{transform:translateY(1px)}
+  .cta:focus-visible{outline:3px solid #9fd9b8;outline-offset:2px}
+  .cta svg{width:20px;height:20px;fill:currentColor;flex:none}
+  .under{font-size:12.5px;color:var(--ink-soft);text-align:center;margin:10px 0 0}
+
+  footer{border-top:1px solid #efe0c8;margin-top:26px;padding:18px 0 34px;font-size:13px;color:var(--ink-soft)}
+  footer p{margin:0 0 6px}
+  footer a{color:var(--wood);text-decoration:none;font-weight:700}
+
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="top">
+    <img src="logo.jpg" alt="لوجو إنفينيتي ستور" width="46" height="46">
+    <div class="brand">
+      <b>INFINITY STORE</b>
+      <span>بياع السعادة</span>
+    </div>
+    <div class="ship">الشحن مجاني</div>
+  </div>
+
+  <main class="hero">
+    <div class="hero-media">
+      <div class="shot">
+        <img src="hero.jpg" alt="فانوس رمضان خشب على شكل هلال مفرّغ، بداخله فانوس معلّق وبرواز صورة" width="900" height="1148" fetchpriority="high">
+        <div class="badge">خصم <span data-save>20</span> جنيه</div>
+      </div>
+    </div>
+
+    <div class="hero-copy">
+      <h1>فانوس رمضان الخشب</h1>
+      <p class="lead">هلال مجسّم مفرّغ بنجوم، فانوس معلّق، وبرواز صورة صغير — بينوّر من الكهرباء.</p>
+
+      <ul class="pts">
+        <li>خشب مقطوع بالليزر</li>
+        <li>هلال مفرّغ بنجوم + فانوس معلّق</li>
+        <li>برواز صورة ولوحة اسم على القاعدة</li>
+        <li>بيشتغل من الكهرباء (فيش عادي)</li>
+      </ul>
+
+      <div class="price">
+        <div class="now"><span data-price>480</span> <small>جنيه</small></div>
+        <div class="was"><span data-old>500</span> جنيه</div>
+        <div class="save">وفّر <span data-save>20</span> جنيه</div>
+      </div>
+      <p class="sub">الشحن مجاني — الطلب عن طريق واتساب.</p>
+
+      <section class="card" id="order">
+        <h2>اطلب قطعتك</h2>
+        <p class="hint">الكمية والتواصل والطلب في خطوة واحدة.</p>
+
+        <div class="qty" role="group" aria-label="الكمية">
+          <button type="button" data-qty="1" aria-pressed="true">١ قطعة</button>
+          <button type="button" data-qty="2" aria-pressed="false">٢ قطعة</button>
+          <button type="button" data-qty="3" aria-pressed="false">٣ قطع</button>
+        </div>
+
+        <form id="f" novalidate>
+          <div class="field" id="w-name">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="اسمك بالكامل" required>
+            <div class="err">اكتب اسمك.</div>
+          </div>
+
+          <div class="field" id="w-phone">
+            <label for="phone">رقم الموبايل (واتساب)</label>
+            <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" required>
+            <div class="err">اكتب رقم موبايل صحيح (11 رقم بيبدأ بـ 01).</div>
+          </div>
+
+          <div class="field" id="w-addr">
+            <label for="addr">العنوان</label>
+            <textarea id="addr" name="addr" placeholder="المحافظة، المدينة، الشارع، رقم العمارة / علامة مميزة" required></textarea>
+            <div class="err">اكتب العنوان بالتفصيل.</div>
+          </div>
+
+          <div class="total">
+            <span>الإجمالي (شامل الشحن)</span>
+            <b><span data-total>480</span> جنيه</b>
+          </div>
+
+          <button class="cta" type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.05c-.24.68-1.4 1.3-1.94 1.35-.54.05-1.05.24-3.5-.73-2.95-1.17-4.79-4.2-4.94-4.4-.15-.2-1.17-1.56-1.17-2.98 0-1.42.75-2.12 1.01-2.4.26-.29.56-.36.75-.36.19 0 .38.002.54.01.17.008.41-.06.64.49.24.56.8 1.94.87 2.08.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.75 1.24 1.61 2.01 1.11.99 2.05 1.3 2.34 1.45.29.15.46.12.63-.07.17-.19.73-.85.93-1.14.2-.29.39-.24.66-.15.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.71-.17 1.39z"/></svg>
+            إرسال الطلب على واتساب
+          </button>
+          <p class="under">هيفتح واتساب برسالة فيها تفاصيل طلبك جاهزة — مش محتاج تدفع دلوقتي.</p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p><b>العنوان:</b> درين المحطة، الغربية — خلف صيدلية الدكتوره إيه الحرش</p>
+    <p><b>إنستجرام:</b> <a href="https://www.instagram.com/__infinity_2" target="_blank" rel="noopener">@__infinity_2</a></p>
+    <p>إنفينيتي ستور — بياع السعادة · شغلنا بيصنع بكل حب</p>
+  </footer>
+</div>
+
+<script>
+/* ============================================================
+   الأرقام اللي بتتغير من مكان واحد
+   ============================================================ */
+const CONFIG = {
+  PRICE: 480,                 // السعر بعد الخصم (جنيه)
+  OLD_PRICE: 500,             // السعر قبل الخصم (جنيه)
+  SHIPPING: 0,                // الشحن بالجنيه — 0 يعني مجاني
+  WHATSAPP: '201030632854',   // رقم الواتساب اللي بيستقبل الطلبات
+  PRODUCT: 'فانوس رمضان الخشب'
+};
+
+(function () {
+  const q = (s, r) => (r || document).querySelector(s);
+  const qa = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
+  const fmt = n => n.toLocaleString('en-US');
+  let qty = 1;
+
+  // الأرقام المعروضة على الصفحة
+  qa('[data-price]').forEach(el => el.textContent = fmt(CONFIG.PRICE));
+  qa('[data-old]').forEach(el => el.textContent = fmt(CONFIG.OLD_PRICE));
+  qa('[data-save]').forEach(el => el.textContent = fmt(Math.max(0, CONFIG.OLD_PRICE - CONFIG.PRICE)));
+
+  function total() { return CONFIG.PRICE * qty + CONFIG.SHIPPING; }
+  function paint() {
+    qa('[data-total]').forEach(el => el.textContent = fmt(total()));
+    qa('.qty button').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.qty) === qty)));
+  }
+
+  qa('.qty button').forEach(b => b.addEventListener('click', () => { qty = Number(b.dataset.qty); paint(); }));
+  paint();
+
+  // أرقام عربية إلى إنجليزية + تنظيف
+  const digits = s => (s || '')
+    .replace(/[\u0660-\u0669]/g, d => d.charCodeAt(0) - 0x0660)
+    .replace(/[\u06F0-\u06F9]/g, d => d.charCodeAt(0) - 0x06F0)
+    .replace(/[^\d+]/g, '');
+
+  function bad(id, on) { q('#' + id).classList.toggle('bad', !!on); }
+
+  const form = q('#f');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name = q('#name').value.trim();
+    const phone = digits(q('#phone').value);
+    const addr = q('#addr').value.trim();
+
+    // 20xxxxxxxxxx أو 0020xxxxxxxxxx أو 01xxxxxxxxx → نوحّدها لـ 01xxxxxxxxx
+    let local = phone.replace(/^\+/, '').replace(/^00/, '');
+    if (local.indexOf('20') === 0 && local.length > 11) local = '0' + local.slice(2);
+
+    const nameBad = name.length < 2;
+    const phoneBad = !/^01\d{9}$/.test(local);
+    const addrBad = addr.length < 8;
+    bad('w-name', nameBad); bad('w-phone', phoneBad); bad('w-addr', addrBad);
+
+    if (nameBad) { q('#name').focus(); return; }
+    if (phoneBad) { q('#phone').focus(); return; }
+    if (addrBad) { q('#addr').focus(); return; }
+
+    const lines = [
+      'طلب جديد من صفحة إنفينيتي ستور',
+      '',
+      'المنتج: ' + CONFIG.PRODUCT,
+      'الكمية: ' + qty,
+      'الإجمالي: ' + fmt(total()) + ' جنيه' + (CONFIG.SHIPPING === 0 ? ' (الشحن مجاني)' : ''),
+      '',
+      'الاسم: ' + name,
+      'الموبايل: ' + local,
+      'العنوان: ' + addr
+    ];
+
+    const url = 'https://wa.me/' + CONFIG.WHATSAPP + '?text=' + encodeURIComponent(lines.join('\n'));
+    window.open(url, '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
